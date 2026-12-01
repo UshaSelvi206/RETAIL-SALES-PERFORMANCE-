@@ -71,6 +71,7 @@ Created Pivot Tables to analyze:
 - Orders handled by each sales executive.
 - Monthly sales trends from January to September 2026.
 - Average order value across different cities.
+  ![Retail Sales Dashboard](Screenshot.png)
 
 ### 4. Dashboard Development
 
